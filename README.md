@@ -8,7 +8,7 @@
 - 🖼️ My photographs page: **[AlayeVast 500px](https://500px.com.cn/AlayeVast)**
 - 📰 My blog site: **https://blog.alayedong.cn**
 
-[![GitHub Stats](https://github-stats-extended-self-host.vercel.app/api?username=Alaye-Dong&include_all_commits=true&theme=transparent)](https://github-readme-stats-self-host.vercel.app/api?username=Alaye-Dong&include_all_commits=true&theme=transparent)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Alaye-Dong&rank_icon=percentile&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=Alaye-Dong&rank_icon=percentile&include_all_commits=true&theme=transparent)
 [![Top Langs](https://github-stats-extended-self-host.vercel.app/api/top-langs?username=Alaye-Dong&layout=compact&langs_count=6&theme=transparent)](https://github-stats-extended-self-host.vercel.app/api/top-langs?username=Alaye-Dong&layout=compact&langs_count=8&theme=transparent)
 
 <details>	
