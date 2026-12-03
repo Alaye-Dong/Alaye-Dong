@@ -39,7 +39,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-496%20hrs%2016%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-29-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.72%20million%20lines%20of%20code-blue?style=flat)
 
@@ -47,7 +47,7 @@
 
 > 📦 160.1 kB Used in GitHub's Storage 
  > 
-> 🏆 471 Contributions in the Year 2026
+> 🏆 473 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -58,21 +58,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                312 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-🌆 Daytime                1253 commits        ██████████░░░░░░░░░░░░░░░   39.88 % 
-🌃 Evening                1207 commits        ██████████░░░░░░░░░░░░░░░   38.42 % 
-🌙 Night                  370 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
+🌞 Morning                312 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.92 % 
+🌆 Daytime                1253 commits        ██████████░░░░░░░░░░░░░░░   39.85 % 
+🌃 Evening                1207 commits        ██████████░░░░░░░░░░░░░░░   38.39 % 
+🌙 Night                  372 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   583 commits         █████░░░░░░░░░░░░░░░░░░░░   18.56 % 
-Tuesday                  533 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
-Wednesday                387 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
-Thursday                 530 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
-Friday                   427 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Monday                   583 commits         █████░░░░░░░░░░░░░░░░░░░░   18.54 % 
+Tuesday                  533 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
+Wednesday                387 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
+Thursday                 532 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+Friday                   427 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
 Saturday                 309 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
-Sunday                   373 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
+Sunday                   373 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.86 % 
 ```
 
 
@@ -80,45 +80,45 @@ Sunday                   373 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 6 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   28.36 % 
-Other                    3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
-TypeScript               3 hrs 35 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
-Python                   2 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
-JavaScript               1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 % 
+TypeScript               9 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   28.99 % 
+Markdown                 8 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   25.18 % 
+Python                   3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
+JavaScript               2 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
+Text                     2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
 
 🔥 Editors: 
-Codex Vscode             13 hrs 25 mins      ███████████████░░░░░░░░░░   60.76 % 
-VS Code                  8 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   39.24 % 
+Codex Vscode             19 hrs 34 mins      ███████████████░░░░░░░░░░   59.50 % 
+VS Code                  13 hrs 19 mins      ██████████░░░░░░░░░░░░░░░   40.50 % 
 
 🐱‍💻 Projects: 
-brand-comment-scraper    12 hrs 29 mins      ██████████████░░░░░░░░░░░   56.53 % 
-buxi-sentiment-monitior  6 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   27.39 % 
-Automa                   3 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
-https-github-com-cv-cat-c23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
-pm-panel                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+brand-comment-scraper    16 hrs 46 mins      █████████████░░░░░░░░░░░░   51.00 % 
+buxi-sentiment-monitior  12 hrs 40 mins      ██████████░░░░░░░░░░░░░░░   38.55 % 
+Automa                   3 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
+blog-astro-fuwari        11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+pm-panel                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 21 hrs 45 mins (98.49%)
+⏱ AI Coding Time: 32 hrs 20 mins (98.31%)
 
-✍️ 10,867 lines written by AI, 8 lines written by hand (99.93% AI-written)
+✍️ 16,365 lines written by AI, 43 lines written by hand (99.74% AI-written)
 
-🔤 22,336,949 Input Tokens, 2,665,898 Output Tokens
+🔤 39,932,699 Input Tokens, 5,185,207 Output Tokens
 
-💵 $160.04 Estimated AI Cost This Week
+💵 $323.46 Estimated AI Cost This Week
 
-🧠 44 AI Sessions, 209 AI Prompts
+🧠 68 AI Sessions, 328 AI Prompts
 
-GPT                      11,849 lines        █████████████████████████   100.00 % 
+GPT                      17,723 lines        █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.93% of written lines came from AI
-📄 Detailed Prompter — average 690 characters per prompt
+🤖 AI-Driven — 99.74% of written lines came from AI
+📄 Detailed Prompter — average 652 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.12% of changed lines were hand-edited
+🚀 High AI Trust — 0.3% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -138,7 +138,7 @@ PowerShell               1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Alaye-Dong/Alaye-Dong/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 15:18:56 UTC
+ Last Updated on 03/12/2026 19:54:51 UTC
 <!--END_SECTION:waka-->
 
 </details>
