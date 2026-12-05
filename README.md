@@ -35,9 +35,9 @@
   <summary><b> ⌚ My WakaTime Stats </b></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C475%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C491%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-496%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-513%20hrs%202%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-29-blue?style=flat)
 
@@ -80,45 +80,45 @@ Sunday                   373 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               9 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   28.99 % 
-Markdown                 8 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   25.18 % 
-Python                   3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
-JavaScript               2 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
-Text                     2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+TypeScript               12 hrs 23 mins      ████████░░░░░░░░░░░░░░░░░   31.51 % 
+Markdown                 11 hrs 29 mins      ███████░░░░░░░░░░░░░░░░░░   29.20 % 
+Python                   3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+JavaScript               2 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
+Text                     2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.50 % 
 
 🔥 Editors: 
-Codex Vscode             19 hrs 34 mins      ███████████████░░░░░░░░░░   59.50 % 
-VS Code                  13 hrs 19 mins      ██████████░░░░░░░░░░░░░░░   40.50 % 
+Codex Vscode             23 hrs 32 mins      ███████████████░░░░░░░░░░   59.84 % 
+VS Code                  15 hrs 47 mins      ██████████░░░░░░░░░░░░░░░   40.16 % 
 
 🐱‍💻 Projects: 
-brand-comment-scraper    16 hrs 46 mins      █████████████░░░░░░░░░░░░   51.00 % 
-buxi-sentiment-monitior  12 hrs 40 mins      ██████████░░░░░░░░░░░░░░░   38.55 % 
-Automa                   3 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
-blog-astro-fuwari        11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
-pm-panel                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+brand-comment-scraper    18 hrs 23 mins      ████████████░░░░░░░░░░░░░   46.74 % 
+buxi-sentiment-monitior  17 hrs 21 mins      ███████████░░░░░░░░░░░░░░   44.12 % 
+Automa                   3 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
+blog-astro-fuwari        11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+pm-panel                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 20 mins (98.31%)
+⏱ AI Coding Time: 38 hrs 35 mins (98.11%)
 
-✍️ 16,365 lines written by AI, 43 lines written by hand (99.74% AI-written)
+✍️ 21,546 lines written by AI, 44 lines written by hand (99.8% AI-written)
 
-🔤 39,932,699 Input Tokens, 5,185,207 Output Tokens
+🔤 51,881,476 Input Tokens, 6,648,505 Output Tokens
 
-💵 $323.46 Estimated AI Cost This Week
+💵 $568.67 Estimated AI Cost This Week
 
-🧠 68 AI Sessions, 328 AI Prompts
+🧠 79 AI Sessions, 368 AI Prompts
 
-GPT                      17,723 lines        █████████████████████████   100.00 % 
+GPT                      23,619 lines        █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📄 Detailed Prompter — average 652 characters per prompt
+🤖 AI-Driven — 99.8% of written lines came from AI
+📄 Detailed Prompter — average 669 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.3% of changed lines were hand-edited
+🚀 High AI Trust — 0.23% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -138,7 +138,7 @@ PowerShell               1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Alaye-Dong/Alaye-Dong/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 19:54:51 UTC
+ Last Updated on 05/12/2026 01:17:36 UTC
 <!--END_SECTION:waka-->
 
 </details>
