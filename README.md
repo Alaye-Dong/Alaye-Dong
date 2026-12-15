@@ -80,43 +80,43 @@ Sunday                   374 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               16 hrs 5 mins       ████████████░░░░░░░░░░░░░   46.82 % 
-Markdown                 10 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   29.98 % 
-Python                   2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
-Other                    2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
-Bash                     1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
+TypeScript               11 hrs 5 mins       ██████████░░░░░░░░░░░░░░░   38.30 % 
+Markdown                 9 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   33.03 % 
+Python                   3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+Other                    2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
+Bash                     1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
 
 🔥 Editors: 
-Codex Vscode             21 hrs 46 mins      ████████████████░░░░░░░░░   63.30 % 
-VS Code                  12 hrs 37 mins      █████████░░░░░░░░░░░░░░░░   36.70 % 
+Codex Vscode             19 hrs 16 mins      █████████████████░░░░░░░░   66.57 % 
+VS Code                  9 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░   33.43 % 
 
 🐱‍💻 Projects: 
-buxi-sentiment-monitior  22 hrs 8 mins       ████████████████░░░░░░░░░   64.39 % 
-brand-comment-scraper    10 hrs 47 mins      ████████░░░░░░░░░░░░░░░░░   31.38 % 
-Automa                   1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
-cha-k                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+buxi-sentiment-monitior  14 hrs 53 mins      █████████████░░░░░░░░░░░░   51.45 % 
+brand-comment-scraper    10 hrs 23 mins      █████████░░░░░░░░░░░░░░░░   35.91 % 
+Automa                   3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
+cha-k                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 2 mins (99.0%)
+⏱ AI Coding Time: 28 hrs 42 mins (99.15%)
 
-✍️ 13,731 lines written by AI, 19 lines written by hand (99.86% AI-written)
+✍️ 10,569 lines written by AI, 19 lines written by hand (99.82% AI-written)
 
-🔤 37,045,517 Input Tokens, 4,590,423 Output Tokens
+🔤 34,106,536 Input Tokens, 3,794,954 Output Tokens
 
-💵 $253.63 Estimated AI Cost This Week
+💵 $217.26 Estimated AI Cost This Week
 
-🧠 71 AI Sessions, 290 AI Prompts
+🧠 65 AI Sessions, 264 AI Prompts
 
-GPT                      16,419 lines        █████████████████████████   100.00 % 
+GPT                      12,956 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.86% of written lines came from AI
-📄 Detailed Prompter — average 587 characters per prompt
+🤖 AI-Driven — 99.82% of written lines came from AI
+📄 Detailed Prompter — average 629 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.12% of changed lines were hand-edited
+🚀 High AI Trust — 0.15% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -136,7 +136,7 @@ PowerShell               1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Alaye-Dong/Alaye-Dong/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 08:12:54 UTC
+ Last Updated on 15/12/2026 14:21:38 UTC
 <!--END_SECTION:waka-->
 
 </details>
