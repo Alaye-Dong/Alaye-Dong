@@ -35,11 +35,11 @@
   <summary><b> ⌚ My WakaTime Stats </b></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C556%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C565%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-581%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-590%20hrs%2013%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-29-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.72%20million%20lines%20of%20code-blue?style=flat)
 
@@ -80,45 +80,45 @@ Sunday                   374 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               19 hrs 8 mins       ████████████░░░░░░░░░░░░░   47.04 % 
-Markdown                 11 hrs 18 mins      ███████░░░░░░░░░░░░░░░░░░   27.79 % 
-Python                   3 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
-Other                    2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
-JavaScript               1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+TypeScript               18 hrs 2 mins       ███████████░░░░░░░░░░░░░░   44.22 % 
+Markdown                 10 hrs 52 mins      ███████░░░░░░░░░░░░░░░░░░   26.66 % 
+Python                   4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
+Other                    2 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+JavaScript               2 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.93 % 
 
 🔥 Editors: 
-Codex Vscode             22 hrs 9 mins       ██████████████░░░░░░░░░░░   54.48 % 
-VS Code                  18 hrs 30 mins      ███████████░░░░░░░░░░░░░░   45.52 % 
+Codex Vscode             24 hrs 42 mins      ███████████████░░░░░░░░░░   60.57 % 
+VS Code                  16 hrs 4 mins       ██████████░░░░░░░░░░░░░░░   39.43 % 
 
 🐱‍💻 Projects: 
-buxi-sentiment-monitior  23 hrs 55 mins      ███████████████░░░░░░░░░░   58.83 % 
-brand-comment-scraper    12 hrs 28 mins      ████████░░░░░░░░░░░░░░░░░   30.65 % 
-Automa                   3 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
-xi                       50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
-codex-subagent-model-rout2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+buxi-sentiment-monitior  22 hrs 47 mins      ██████████████░░░░░░░░░░░   55.87 % 
+brand-comment-scraper    13 hrs 26 mins      ████████░░░░░░░░░░░░░░░░░   32.95 % 
+Automa                   3 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
+xi                       50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+lark-base-card-bridge-mia12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 hrs 22 mins (99.26%)
+⏱ AI Coding Time: 40 hrs 29 mins (99.3%)
 
-✍️ 23,624 lines written by AI, 2 lines written by hand (99.99% AI-written)
+✍️ 39,430 lines written by AI, 2 lines written by hand (99.99% AI-written)
 
-🔤 49,522,995 Input Tokens, 5,178,121 Output Tokens
+🔤 47,318,189 Input Tokens, 5,584,419 Output Tokens
 
-💵 $379.34 Estimated AI Cost This Week
+💵 $1396.13 Estimated AI Cost This Week
 
-🧠 63 AI Sessions, 367 AI Prompts
+🧠 66 AI Sessions, 357 AI Prompts
 
-GPT                      27,763 lines        █████████████████████████   99.35 % 
-DeepSeek                 182 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+GPT                      29,095 lines        █████████████████░░░░░░░░   66.91 % 
+DeepSeek                 14,390 lines        ████████░░░░░░░░░░░░░░░░░   33.09 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.99% of written lines came from AI
-📝 Concise Prompter — average 439 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.01% of changed lines were hand-edited
+📝 Concise Prompter — average 431 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -138,7 +138,7 @@ PowerShell               1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Alaye-Dong/Alaye-Dong/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:34:21 UTC
+ Last Updated on 17/12/2026 22:27:05 UTC
 <!--END_SECTION:waka-->
 
 </details>
