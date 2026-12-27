@@ -35,11 +35,11 @@
   <summary><b> ⌚ My WakaTime Stats </b></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C610%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C616%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-640%20hrs%2050%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-648%20hrs%2021%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.72%20million%20lines%20of%20code-blue?style=flat)
 
@@ -80,45 +80,45 @@ Sunday                   374 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               21 hrs 25 mins      ████████████░░░░░░░░░░░░░   49.28 % 
-Markdown                 9 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   22.38 % 
-Other                    6 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
-Bash                     2 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
-Python                   1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
+TypeScript               20 hrs 22 mins      ████████████░░░░░░░░░░░░░   47.85 % 
+Markdown                 9 hrs 15 mins       █████░░░░░░░░░░░░░░░░░░░░   21.75 % 
+Other                    7 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+Bash                     2 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+Python                   1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.76 % 
 
 🔥 Editors: 
-Codex Vscode             33 hrs 33 mins      ███████████████████░░░░░░   77.16 % 
-VS Code                  9 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
+Codex Vscode             33 hrs 22 mins      ████████████████████░░░░░   78.36 % 
+VS Code                  9 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
 
 🐱‍💻 Projects: 
-buxi-sentiment-monitior  19 hrs 55 mins      ███████████░░░░░░░░░░░░░░   45.83 % 
-card-bus                 16 hrs 47 mins      ██████████░░░░░░░░░░░░░░░   38.61 % 
-brand-comment-scraper    5 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
-Automa                   34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-openviking-codex         7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+buxi-sentiment-monitior  19 hrs 3 mins       ███████████░░░░░░░░░░░░░░   44.74 % 
+card-bus                 16 hrs 43 mins      ██████████░░░░░░░░░░░░░░░   39.25 % 
+brand-comment-scraper    5 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+starter-tanstack-forge   40 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+Automa                   34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 42 hrs 32 mins (97.82%)
+⏱ AI Coding Time: 41 hrs 31 mins (97.5%)
 
-✍️ 35,879 lines written by AI, 27 lines written by hand (99.92% AI-written)
+✍️ 34,973 lines written by AI, 27 lines written by hand (99.92% AI-written)
 
-🔤 63,635,478 Input Tokens, 7,228,173 Output Tokens
+🔤 62,116,594 Input Tokens, 7,191,447 Output Tokens
 
-💵 $1790.95 Estimated AI Cost This Week
+💵 $1812.50 Estimated AI Cost This Week
 
-🧠 105 AI Sessions, 349 AI Prompts
+🧠 110 AI Sessions, 353 AI Prompts
 
-DeepSeek                 22,255 lines        ██████████████░░░░░░░░░░░   57.57 % 
-GPT                      16,401 lines        ███████████░░░░░░░░░░░░░░   42.43 % 
+DeepSeek                 22,255 lines        ███████████████░░░░░░░░░░   59.06 % 
+GPT                      15,424 lines        ██████████░░░░░░░░░░░░░░░   40.94 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.92% of written lines came from AI
-📄 Detailed Prompter — average 891 characters per prompt
+📄 Detailed Prompter — average 933 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.31% of changed lines were hand-edited
+🚀 High AI Trust — 0.34% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -138,7 +138,7 @@ PowerShell               1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Alaye-Dong/Alaye-Dong/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:19:56 UTC
+ Last Updated on 27/12/2026 22:37:58 UTC
 <!--END_SECTION:waka-->
 
 </details>
