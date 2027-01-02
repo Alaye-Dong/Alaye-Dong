@@ -35,11 +35,11 @@
   <summary><b> ⌚ My WakaTime Stats </b></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C634%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C639%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-672%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-678%20hrs%203%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.72%20million%20lines%20of%20code-blue?style=flat)
 
@@ -47,7 +47,7 @@
 
 > 📦 160.1 kB Used in GitHub's Storage 
  > 
-> 🏆 476 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -80,45 +80,45 @@ Sunday                   374 commits         ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               21 hrs 14 mins      ████████████░░░░░░░░░░░░░   48.82 % 
-Other                    9 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   22.69 % 
-Markdown                 4 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
-Bash                     3 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
-Python                   2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+TypeScript               19 hrs 28 mins      █████████████░░░░░░░░░░░░   51.63 % 
+Other                    8 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.57 % 
+Markdown                 3 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+Python                   2 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Bash                     2 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
 
 🔥 Editors: 
-Codex Vscode             25 hrs 58 mins      ███████████████░░░░░░░░░░   59.67 % 
-VS Code                  17 hrs 22 mins      ██████████░░░░░░░░░░░░░░░   39.92 % 
-Codex CLI                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+Codex Vscode             22 hrs 59 mins      ███████████████░░░░░░░░░░   60.96 % 
+VS Code                  14 hrs 32 mins      ██████████░░░░░░░░░░░░░░░   38.56 % 
+Codex CLI                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 
 🐱‍💻 Projects: 
-card-bus                 28 hrs 53 mins      █████████████████░░░░░░░░   66.38 % 
-brand-comment-scraper    7 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
-buxi-sentiment-monitior  5 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
-starter-tanstack-forge   1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
-default                  43 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.68 % 
+card-bus                 24 hrs 11 mins      ████████████████░░░░░░░░░   64.14 % 
+brand-comment-scraper    5 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+buxi-sentiment-monitior  5 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+starter-tanstack-forge   1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+default                  44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 42 hrs 56 mins (98.66%)
+⏱ AI Coding Time: 37 hrs 19 mins (98.98%)
 
-✍️ 25,407 lines written by AI, 6 lines written by hand (99.98% AI-written)
+✍️ 18,666 lines written by AI, 2 lines written by hand (99.99% AI-written)
 
-🔤 56,019,783 Input Tokens, 5,262,414 Output Tokens
+🔤 50,633,432 Input Tokens, 4,343,402 Output Tokens
 
-💵 $1953.52 Estimated AI Cost This Week
+💵 $1643.43 Estimated AI Cost This Week
 
-🧠 136 AI Sessions, 738 AI Prompts
+🧠 125 AI Sessions, 701 AI Prompts
 
-DeepSeek                 15,308 lines        ██████████████░░░░░░░░░░░   56.12 % 
-GPT                      11,970 lines        ███████████░░░░░░░░░░░░░░   43.88 % 
+GPT                      11,661 lines        ██████████████░░░░░░░░░░░   57.04 % 
+DeepSeek                 8,781 lines         ███████████░░░░░░░░░░░░░░   42.96 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.98% of written lines came from AI
-📚 Verbose Prompter — average 3,385 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+🤖 AI-Driven — 99.99% of written lines came from AI
+📚 Verbose Prompter — average 3,507 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.08% of changed lines were hand-edited
 ```
 
@@ -139,7 +139,7 @@ PowerShell               1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Alaye-Dong/Alaye-Dong/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:53:49 UTC
+ Last Updated on 02/01/2027 00:01:56 UTC
 <!--END_SECTION:waka-->
 
 </details>
